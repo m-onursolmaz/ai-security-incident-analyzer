@@ -1,0 +1,21 @@
+{
+  "name": "ai-security-incident-analyzer",
+  "version": "1.0.0",
+  "description": "AI destekli, web tabanlı SOC/SIEM güvenlik olayı analiz uygulaması",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build:frontend": "npm run build --workspace frontend",
+    "start:backend": "npm run start --workspace backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.4"
+  }
+}

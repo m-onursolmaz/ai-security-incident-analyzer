@@ -1,0 +1,38 @@
+# Bağımlılıklar
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Ortam değişkenleri
+.env
+backend/.env
+frontend/.env
+!.env.example
+
+# SQLite veritabanı dosyaları
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Build / dist çıktıları
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+# Log dosyaları
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# İşletim sistemi geçici dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör dosyaları
+.vscode/
+.idea/
+*.swp
